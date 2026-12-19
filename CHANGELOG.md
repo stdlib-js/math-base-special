@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-08)
+## Unreleased (2026-12-19)
 
 <section class="features">
 
@@ -95,9 +95,9 @@
 
 ### Closed Issues
 
-A total of 13 issues were closed in this release:
+A total of 16 issues were closed in this release:
 
-[#1891](https://github.com/stdlib-js/stdlib/issues/1891), [#2089](https://github.com/stdlib-js/stdlib/issues/2089), [#10377](https://github.com/stdlib-js/stdlib/issues/10377), [#10846](https://github.com/stdlib-js/stdlib/issues/10846), [#11230](https://github.com/stdlib-js/stdlib/issues/11230), [#11327](https://github.com/stdlib-js/stdlib/issues/11327), [#11883](https://github.com/stdlib-js/stdlib/issues/11883), [#11983](https://github.com/stdlib-js/stdlib/issues/11983), [#12121](https://github.com/stdlib-js/stdlib/issues/12121), [#12334](https://github.com/stdlib-js/stdlib/issues/12334), [#13033](https://github.com/stdlib-js/stdlib/issues/13033), [#13113](https://github.com/stdlib-js/stdlib/issues/13113), [#15666](https://github.com/stdlib-js/stdlib/issues/15666)
+[#1891](https://github.com/stdlib-js/stdlib/issues/1891), [#2089](https://github.com/stdlib-js/stdlib/issues/2089), [#10377](https://github.com/stdlib-js/stdlib/issues/10377), [#10846](https://github.com/stdlib-js/stdlib/issues/10846), [#11230](https://github.com/stdlib-js/stdlib/issues/11230), [#11327](https://github.com/stdlib-js/stdlib/issues/11327), [#11883](https://github.com/stdlib-js/stdlib/issues/11883), [#11983](https://github.com/stdlib-js/stdlib/issues/11983), [#12121](https://github.com/stdlib-js/stdlib/issues/12121), [#12334](https://github.com/stdlib-js/stdlib/issues/12334), [#13033](https://github.com/stdlib-js/stdlib/issues/13033), [#13113](https://github.com/stdlib-js/stdlib/issues/13113), [#15666](https://github.com/stdlib-js/stdlib/issues/15666), [#16586](https://github.com/stdlib-js/stdlib/issues/16586), [#16783](https://github.com/stdlib-js/stdlib/issues/16783), [#16919](https://github.com/stdlib-js/stdlib/issues/16919)
 
 </section>
 
@@ -109,6 +109,55 @@ A total of 13 issues were closed in this release:
 
 <details>
 
+-   [`a1eca36`](https://github.com/stdlib-js/stdlib/commit/a1eca36eb3093945fa9effd483177707a7cdbece) - **chore:** clean-up [(#17439)](https://github.com/stdlib-js/stdlib/pull/17439) _(by Philipp Burckhardt)_
+-   [`617fad8`](https://github.com/stdlib-js/stdlib/commit/617fad82f26a2f3e09e5c6de20f5c40cce218f16) - **docs:** clean-up [(#17447)](https://github.com/stdlib-js/stdlib/pull/17447) _(by Philipp Burckhardt)_
+-   [`9c6177c`](https://github.com/stdlib-js/stdlib/commit/9c6177cc2a72480b2e284c34361cf6bc4e6e5ad6) - **chore:** clean-up [(#17547)](https://github.com/stdlib-js/stdlib/pull/17547) _(by Philipp Burckhardt)_
+-   [`963c77b`](https://github.com/stdlib-js/stdlib/commit/963c77b0686ecf6e7b281782797697637f7236a4) - **refactor:** use `constants/float32/nan` in `math/base/special/binomcoeff` [(#17487)](https://github.com/stdlib-js/stdlib/pull/17487) _(by Kartik)_
+-   [`4ccd68f`](https://github.com/stdlib-js/stdlib/commit/4ccd68faa1f1ef4960b25d128f862137fe7332fd) - **refactor:** use `constants/float32/nan` in `math/base/special/trigammaf` [(#17488)](https://github.com/stdlib-js/stdlib/pull/17488) _(by Kartik)_
+-   [`df6cb1d`](https://github.com/stdlib-js/stdlib/commit/df6cb1d1ac136876e34c7d558b7334b69257f219) - **refactor:** use `constants/float32/nan` in `math/base/special/factoriallnf` [(#17489)](https://github.com/stdlib-js/stdlib/pull/17489) _(by Kartik)_
+-   [`e6fec1e`](https://github.com/stdlib-js/stdlib/commit/e6fec1e4d91dc8e2b143144543e9825ee7a90a54) - **refactor:** use `constants/float32/nan` in `math/base/special/sindf` [(#17491)](https://github.com/stdlib-js/stdlib/pull/17491) _(by Kartik)_
+-   [`a424da5`](https://github.com/stdlib-js/stdlib/commit/a424da5e7e3a5cd82e4040477b6caa4b1c566ca0) - **refactor:** use `constants/float64/nan` in `math/base/special/betaincinv` [(#17492)](https://github.com/stdlib-js/stdlib/pull/17492) _(by Kartik)_
+-   [`2269287`](https://github.com/stdlib-js/stdlib/commit/22692877ba804346efc49fcbd12290ee3b5e8387) - **refactor:** use `constants/float32/nan` in `math/base/special/dirac-deltaf` [(#17416)](https://github.com/stdlib-js/stdlib/pull/17416) _(by Aniket Rana)_
+-   [`9d3787b`](https://github.com/stdlib-js/stdlib/commit/9d3787bc417a4337962a09ac0ad6c8587176090c) - **refactor:** use `constants/float32/nan` in `math/base/special/wrapf` [(#17402)](https://github.com/stdlib-js/stdlib/pull/17402) _(by Kartik)_
+-   [`49f88e9`](https://github.com/stdlib-js/stdlib/commit/49f88e9a6402816d053e261f584673afae5f1ce8) - **refactor:** use `constants/float32/nan` in `math/base/special/cosdf` [(#17403)](https://github.com/stdlib-js/stdlib/pull/17403) _(by Kartik)_
+-   [`7805947`](https://github.com/stdlib-js/stdlib/commit/78059478eb198e219b63143fb7e4d384a1732a89) - **refactor:** use `constants/float32/nan` in `math/base/special/logitf` [(#17404)](https://github.com/stdlib-js/stdlib/pull/17404) _(by Kartik)_
+-   [`0a4deb4`](https://github.com/stdlib-js/stdlib/commit/0a4deb436e9d9de46b5ee5b4ef49c275f420abd7) - **refactor:** use `constants/float32/nan` in `math/base/special/sincf` [(#17405)](https://github.com/stdlib-js/stdlib/pull/17405) _(by Kartik)_
+-   [`aede152`](https://github.com/stdlib-js/stdlib/commit/aede152864e1a7f79ffdd41d7eb5152f9b4543d5) - **refactor:** use `constants/float32/nan` in `math/base/special/roundf` [(#17401)](https://github.com/stdlib-js/stdlib/pull/17401) _(by Kartik)_
+-   [`400dc7c`](https://github.com/stdlib-js/stdlib/commit/400dc7c9c4712fdc7553d41ce2c5efbe1ce3a403) - **refactor:** use `constants/float32/nan` in `math/base/special/cosf` [(#17392)](https://github.com/stdlib-js/stdlib/pull/17392) _(by Kartik)_
+-   [`689f629`](https://github.com/stdlib-js/stdlib/commit/689f6297576c83b874956c0dfaad3d4846a05bca) - **refactor:** use `constants/float32/nan` in `math/base/special/sinf` [(#17393)](https://github.com/stdlib-js/stdlib/pull/17393) _(by Kartik)_
+-   [`ee491f8`](https://github.com/stdlib-js/stdlib/commit/ee491f89a64da28a6ca4eab1d9a8bde1503a6ee8) - **refactor:** use `constants/float32/nan` in `math/base/special/tanf` [(#17394)](https://github.com/stdlib-js/stdlib/pull/17394) _(by Kartik)_
+-   [`6c883b2`](https://github.com/stdlib-js/stdlib/commit/6c883b2e90fb6d0e40e478d7f8bb0adf05482a96) - **refactor:** use `constants/float32/nan` in `math/base/special/hypotf` [(#17396)](https://github.com/stdlib-js/stdlib/pull/17396) _(by Kartik)_
+-   [`f465b3d`](https://github.com/stdlib-js/stdlib/commit/f465b3ded4bcc118aadc7a5a374302896c0f2da3) - **refactor:** use `constants/float32/nan` in `math/base/special/log1pf` [(#17395)](https://github.com/stdlib-js/stdlib/pull/17395) _(by Kartik)_
+-   [`6061066`](https://github.com/stdlib-js/stdlib/commit/606106681a78b03fcc7ad4a9eeb24c0afec15bb9) - **bench:** add missing `time.h` includes to C benchmarks [(#17299)](https://github.com/stdlib-js/stdlib/pull/17299) _(by Philipp Burckhardt)_
+-   [`170a8db`](https://github.com/stdlib-js/stdlib/commit/170a8db0dad8a4d899ec7c0a7068d0b641db06cb) - **refactor:** use `constants/float32/nan` in `math/base/special/atanhf` [(#17079)](https://github.com/stdlib-js/stdlib/pull/17079) _(by Chirag Anand)_
+-   [`9bfb113`](https://github.com/stdlib-js/stdlib/commit/9bfb1131b22a421b4646715fe8f9b6889ab75c7a) - **refactor:** use `constants/float32/nan` in `math/base/special/heavisidef` [(#17021)](https://github.com/stdlib-js/stdlib/pull/17021) _(by Debojit Dey)_
+-   [`ebbcbbd`](https://github.com/stdlib-js/stdlib/commit/ebbcbbd476c0357de490fc720e137db7b3ec9965) - **refactor:** use `constants/float32/nan` in `math/base/special/bernoullif` [(#17040)](https://github.com/stdlib-js/stdlib/pull/17040) _(by Chirag Anand)_
+-   [`6627ca6`](https://github.com/stdlib-js/stdlib/commit/6627ca6a16525cc412657f929f252243b255f694) - **docs:** update table markup [(#17047)](https://github.com/stdlib-js/stdlib/pull/17047) _(by Muhammad Haris)_
+-   [`0fc5c18`](https://github.com/stdlib-js/stdlib/commit/0fc5c18f2082472b02bb7d12994820c8b911b18b) - **docs:** update table markup [(#17046)](https://github.com/stdlib-js/stdlib/pull/17046) _(by Muhammad Haris)_
+-   [`70d5a6e`](https://github.com/stdlib-js/stdlib/commit/70d5a6e8cc4c89bd2a0f85b6556c501059457afc) - **docs:** fix return annotations [(#16992)](https://github.com/stdlib-js/stdlib/pull/16992) _(by Philipp Burckhardt)_
+-   [`e5d18df`](https://github.com/stdlib-js/stdlib/commit/e5d18dff3b18cf5cd496aaf9535eababf5d8bf36) - **chore:** fix EditorConfig lint errors [(#16785)](https://github.com/stdlib-js/stdlib/pull/16785) _(by Deepanshu-Mehta)_
+-   [`cfa768d`](https://github.com/stdlib-js/stdlib/commit/cfa768d31449f48928606f58152e948a912245ad) - **docs:** fix return annotation in `math/base/special/bernoulli` [(#16952)](https://github.com/stdlib-js/stdlib/pull/16952) _(by Kartik)_
+-   [`ca56d36`](https://github.com/stdlib-js/stdlib/commit/ca56d36805c551a504e4bca4e230c7090ff1650a) - **docs:** fix typo [(#16920)](https://github.com/stdlib-js/stdlib/pull/16920) _(by ItsAbir005)_
+-   [`14ef5a0`](https://github.com/stdlib-js/stdlib/commit/14ef5a0e9855baea02de8a0c501987a2fc053759) - **docs:** update example [(#16860)](https://github.com/stdlib-js/stdlib/pull/16860) _(by Tanu Saini)_
+-   [`b4c71e0`](https://github.com/stdlib-js/stdlib/commit/b4c71e050447cb4726c457388d250a862d1c99a2) - **chore:** clean-up [(#16778)](https://github.com/stdlib-js/stdlib/pull/16778) _(by Philipp Burckhardt)_
+-   [`ad3b5f7`](https://github.com/stdlib-js/stdlib/commit/ad3b5f7aede02b68f622d3b1d35c4384189f38ea) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`cf5dbf8`](https://github.com/stdlib-js/stdlib/commit/cf5dbf89209471ed40b975fdd186aa10f43d78ba) - **refactor:** use `constants/float32/nan` in `math/base/special/fast/acoshf` [(#16857)](https://github.com/stdlib-js/stdlib/pull/16857) _(by Kartik)_
+-   [`19c9b24`](https://github.com/stdlib-js/stdlib/commit/19c9b24dc33dcdc99fd41ba11632be1951c0b698) - **refactor:** use `constants/float32/nan` in `math/base/special/acoshf` [(#16845)](https://github.com/stdlib-js/stdlib/pull/16845) _(by Uday Gund)_
+-   [`a17bfe6`](https://github.com/stdlib-js/stdlib/commit/a17bfe699a6cca35c5a93bdec2afbaa3242af8ff) - **refactor:** use `constants/float32/nan` in `math/base/special/asinf` [(#16847)](https://github.com/stdlib-js/stdlib/pull/16847) _(by Uday Gund)_
+-   [`f82b54b`](https://github.com/stdlib-js/stdlib/commit/f82b54b5e08de9cea9aaf6e6d179960bc583f3e9) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`3a627f0`](https://github.com/stdlib-js/stdlib/commit/3a627f07dba028f23fceabc48cbdda8cc1beca69) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
+-   [`0741e98`](https://github.com/stdlib-js/stdlib/commit/0741e986476d1d085f985124dfc814415d11db13) - **refactor:** use `constants/float64/nan` in `math/base/special/nanmin` [(#16750)](https://github.com/stdlib-js/stdlib/pull/16750) _(by Anchal Gupta, Athan Reines)_
+-   [`4f37391`](https://github.com/stdlib-js/stdlib/commit/4f37391df8570463bc64e4507b9998fda5f7c256) - **docs:** update use of format specifiers in examples [(#16734)](https://github.com/stdlib-js/stdlib/pull/16734) _(by Philipp Burckhardt)_
+-   [`13f56f9`](https://github.com/stdlib-js/stdlib/commit/13f56f9ebfee2184739d405aa9a9da6a2d497a99) - **chore:** rename files [(#11856)](https://github.com/stdlib-js/stdlib/pull/11856) _(by Philipp Burckhardt)_
+-   [`43833be`](https://github.com/stdlib-js/stdlib/commit/43833be881b2af16c9392ce0e76898fba28d60ce) - **refactor:** use `constants/float32/nan` in `math/base/special/minf` [(#16673)](https://github.com/stdlib-js/stdlib/pull/16673) _(by Mustansir-06)_
+-   [`7f2ff7a`](https://github.com/stdlib-js/stdlib/commit/7f2ff7a3158ddbace4dede033bcce7af01c5111c) - **test:** fix C++ fixture runner for `math/base/special/ellipe` [(#16629)](https://github.com/stdlib-js/stdlib/pull/16629) _(by Mara Averick)_
+-   [`f1f573c`](https://github.com/stdlib-js/stdlib/commit/f1f573c8223b7d3ba6eb772c74ce819996a4dc32) - **test:** fix C++ fixture runner for `math/base/special/expm1` [(#16628)](https://github.com/stdlib-js/stdlib/pull/16628) _(by Mara Averick)_
+-   [`fdaaa9c`](https://github.com/stdlib-js/stdlib/commit/fdaaa9cb6bf3a8b7d58ee3ce2abc49ce6aecba91) - **refactor:** use `constants/float32/nan` in `math/base/special/maxf` [(#16637)](https://github.com/stdlib-js/stdlib/pull/16637) _(by Mustansir-06)_
+-   [`0a54a1b`](https://github.com/stdlib-js/stdlib/commit/0a54a1bea05872c1b6f02965f857db553ee40a00) - **chore:** fix JavaScript lint errors [(#16588)](https://github.com/stdlib-js/stdlib/pull/16588) _(by Hayabusa, Athan Reines)_
+-   [`0c06626`](https://github.com/stdlib-js/stdlib/commit/0c06626a9d809646f1ee63cc3d5b1214856accf2) - **docs:** update examples and clean-up [(#16598)](https://github.com/stdlib-js/stdlib/pull/16598) _(by Philipp Burckhardt)_
+-   [`e938fda`](https://github.com/stdlib-js/stdlib/commit/e938fdaf052880e2ec7d5c838de4b6d702a3ccc1) - **bench:** fix Boost function call in `math/base/special/gamma1pm1` [(#16557)](https://github.com/stdlib-js/stdlib/pull/16557) _(by Mara Averick)_
+-   [`2b568bd`](https://github.com/stdlib-js/stdlib/commit/2b568bd727177f95feae9cd3f940084030631b50) - **build:** compile C++ Boost benchmarks with C++14 [(#16556)](https://github.com/stdlib-js/stdlib/pull/16556) _(by Mara Averick)_
+-   [`4ff1612`](https://github.com/stdlib-js/stdlib/commit/4ff16126926ce482b471012528ec526d39cdd1d2) - **build:** upgrade Boost & compile C++ test fixture runners w C++14 [(#16545)](https://github.com/stdlib-js/stdlib/pull/16545) _(by Mara Averick)_
 -   [`34d508a`](https://github.com/stdlib-js/stdlib/commit/34d508a4977ad9ed687293d18fb74dcbc1da2912) - **style:** add missing whitespace [(#16515)](https://github.com/stdlib-js/stdlib/pull/16515) _(by stdlib-bot)_
 -   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
 -   [`7cf5642`](https://github.com/stdlib-js/stdlib/commit/7cf56423a8fe3e959bd334981a00f8428d086127) - **chore:** clean-up [(#16491)](https://github.com/stdlib-js/stdlib/pull/16491) _(by Philipp Burckhardt)_
@@ -565,13 +614,15 @@ A total of 13 issues were closed in this release:
 
 ### Contributors
 
-A total of 50 people contributed to this release. Thank you to the following contributors:
+A total of 62 people contributed to this release. Thank you to the following contributors:
 
 -   A Sivasubramanian Manoj
 -   Aashrith-Vellampalli
 -   Aayush Khanna
 -   Abdelrahim Abdelazim
 -   Akshit Jain
+-   Anchal Gupta
+-   Aniket Rana
 -   Anurag Pappula
 -   Arjan-P
 -   Aryan Sharma
@@ -580,18 +631,26 @@ A total of 50 people contributed to this release. Thank you to the following con
 -   AyushiJain18270
 -   Bhumika Sudarshani
 -   Checkmate
+-   Chirag Anand
+-   Debojit Dey
+-   Deepanshu-Mehta
 -   Devansh Patel
 -   Divyanshu
 -   Egger
 -   Gautam Kaushik
 -   Gunj Joshi
+-   Hayabusa
 -   Ishwar
+-   ItsAbir005
 -   Kamal Singh Rautela
 -   Karan Anand
+-   Kartik
 -   Mandeep2333
 -   Manit Roy
 -   Mara Averick
 -   Moh Zaid Khan
+-   Muhammad Haris
+-   Mustansir-06
 -   Nakul Krishnakumar
 -   Navyansh Kesarwani
 -   Neeraj Pathak
@@ -607,6 +666,8 @@ A total of 50 people contributed to this release. Thank you to the following con
 -   Shantanu Kharwar
 -   Shubham
 -   Syed Ishmum Ahnaf
+-   Tanu Saini
+-   Uday Gund
 -   Ujjwal Verma
 -   Valerie Kwan
 -   Vishal Gaikwad
